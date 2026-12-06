@@ -14,7 +14,8 @@ export function ad(kind) {
   const id = cfg.ads.slots[kind];
   if (live() && id) return `<aside class="ad ad-${kind}"><span class="ad-label">Advertisement</span><div class="ad-box">
 <!-- AD SLOT: ${kind} -->
-<ins class="adsbygoogle" data-ad-client="${esc(cfg.ads.client)}" data-ad-slot="${esc(id)}"></ins>
+<script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/401909661c8a49ba79d64ea23d14e0f6"></script>
+<div id="container-401909661c8a49ba79d64ea23d14e0f6"></div>
 </div></aside>`;
   if (!live() && cfg.ads.preview) return `<aside class="ad ad-${kind}" aria-hidden="true"><span class="ad-label">Advertisement</span><div class="ad-box ad-empty">Ad slot: ${kind}</div></aside>`;
   return '';

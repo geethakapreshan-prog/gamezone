@@ -12,12 +12,12 @@ export default {
   ads: {
     preview: false,           // true = dashed placeholders while no publisher ID is set. false = no slots at all
     extraAdsTxt: [],          // ads.txt lines given to you by game distributors, one string each
-    client: '',               // AdSense publisher ID, e.g. 'ca-pub-1234567890123456'
+    client: 'adsterra',               // AdSense publisher ID, e.g. 'ca-pub-1234567890123456'
     slots: {                  // ad unit IDs (digits) from the AdSense dashboard
-      leaderboard: '',
-      infeed: '',
-      belowPlayer: '',
-      sidebar: ''
+      leaderboard: 'enable',
+      infeed: 'enable',
+      belowPlayer: 'enable',
+      sidebar: 'enable'
     },
     h5GamesAds: false,        // true only once your account is approved for AdSense H5 Games Ads
     testMode: true            // adds data-adbreak-test="on" to H5 Games Ads; set false in production
